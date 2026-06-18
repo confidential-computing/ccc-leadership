@@ -188,5 +188,15 @@
     "category": "Budget Committee",
     "avatar": "",
     "bio": ""
+  },
+  {
+    "id": "caihua-li",
+    "name": "Caihua Li",
+    "role": "Governing Board Member",
+    "organization": "Volcano Engine",
+    "title": "Security Research Scientist",
+    "category": "Governing Board",
+    "avatar": "./leadership-photos/caihua-li.jpg",
+    "bio": "Caihua Li is a Security Research Scientist in the Security Research Group at ByteDance, where his work focuses on confidential computing, LLM infrastructure, and privacy preservation. He currently contributes to the Volcano Engine Jeddak AICC platform, designing hardware-backed solutions that establish verified trust between closed-source LLM providers and end users. Caihua received his Ph.D. in Computer Science from Yale University and his B.S. in Computer Science from Peking University. His research in privacy-preserving systems and cloud-based deep learning inference has been published at premier venues, earning a Distinguished Paper Award at NDSS 2025."
   }
 ]
