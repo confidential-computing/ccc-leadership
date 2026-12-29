@@ -7,6 +7,10 @@ import json
 import os
 import re
 
+
+# Shown when a person has no photo in leadership.json
+PLACEHOLDER_AVATAR = './leadership-photos/placeholder.svg'
+
 def escape_html(text):
     """Escape HTML special characters."""
     if not text:
@@ -40,6 +44,7 @@ def generate_html():
     category_order = [
         {'key': 'Governing Board', 'label': 'Governing Board'},
         {'key': 'Committee Chairs', 'label': 'Outreach'},
+        {'key': 'Regulations & Standards SIG', 'label': 'Regulations & Standards SIG'},
         {'key': 'Technical Advisory Council', 'label': 'Technical Advisory Council'},
         {'key': 'Staff', 'label': 'Staff'},
         {'key': 'Budget Committee', 'label': 'Budget Committee'},
@@ -104,11 +109,13 @@ def generate_html():
             role = person.get('role', '')
             organization = person.get('organization', '')
             title = person.get('title', '')
-            avatar = person.get('avatar', '').replace('./leadership-photos/', 'ccc-leadership/leadership-photos/')
+            # Use a generic placeholder when there is no photo
+            avatar = (person.get('avatar', '') or PLACEHOLDER_AVATAR).replace('./leadership-photos/', 'ccc-leadership/leadership-photos/')
+            avatar_html = f'''            <img class="avatar" src="{escape_html(avatar)}" alt="{escape_html(name)}" width="140" height="140" loading="lazy" />
+'''
             
             html_parts.append(f'''          <div class="leadership-card" data-id="{escape_html(person_id)}" data-category="{escape_html(cat_key)}">
-            <img class="avatar" src="{escape_html(avatar)}" alt="{escape_html(name)}" width="140" height="140" loading="lazy" />
-            <h3 class="name">{escape_html(name)}</h3>
+{avatar_html}            <h3 class="name">{escape_html(name)}</h3>
             <p class="role">{escape_html(role) if role else "—"}</p>
             <p class="organization">{escape_html(organization) if organization else "—"}</p>
             <p class="title">{escape_html(title) if title else "—"}</p>
@@ -133,18 +140,20 @@ def generate_html():
         title = person.get('title', '')
         category = person.get('category', '')
         bio = person.get('bio', '')
-        avatar = person.get('avatar', '').replace('./leadership-photos/', 'ccc-leadership/leadership-photos/')
+        # Use a generic placeholder when there is no photo
+        avatar = (person.get('avatar', '') or PLACEHOLDER_AVATAR).replace('./leadership-photos/', 'ccc-leadership/leadership-photos/')
+        modal_avatar_html = f'''      <div class="modal__avatar-wrap">
+        <img class="modal__avatar" src="{escape_html(avatar)}" alt="{escape_html(name)}" width="140" height="140" />
+      </div>
+
+'''
         
         html_parts.append(f'''  <section id="{escape_html(person_id)}-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="{escape_html(person_id)}-title">
     <a href="#" class="modal__backdrop" aria-hidden="true"></a>
     <div class="modal__card">
       <a href="#" class="modal__close" aria-label="Close">×</a>
 
-      <div class="modal__avatar-wrap">
-        <img class="modal__avatar" src="{escape_html(avatar)}" alt="{escape_html(name)}" width="140" height="140" />
-      </div>
-
-      <div class="modal__header">
+{modal_avatar_html}      <div class="modal__header">
         <h3 id="{escape_html(person_id)}-title">{escape_html(name)}</h3>
         <p class="role">{escape_html(role) if role else "—"}</p>
         <p class="organization">{escape_html(organization) if organization else "—"}</p>
