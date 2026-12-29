@@ -2,7 +2,7 @@
   {
     "id": "nelly-porter",
     "name": "Nelly Porter",
-    "role": "Governing Board Chair",
+    "role": "Premier Member Representative | Governing Board Chair",
     "organization": "Google",
     "title": "Lead of Confidential Computing",
     "category": "Governing Board",
@@ -12,7 +12,7 @@
   {
     "id": "alec-fernandez",
     "name": "Alec Fernandez",
-    "role": "Governing Board Member",
+    "role": "Premier Member Representative",
     "organization": "Microsoft",
     "title": "Azure Program Manager",
     "category": "Governing Board",
@@ -42,7 +42,7 @@
   {
     "id": "michael-oconnor",
     "name": "Michael O'Connor",
-    "role": "Governing Board Vice Chair",
+    "role": "Premier Member Representative",
     "organization": "NVIDIA",
     "title": "Senior Director of Software Architecture",
     "category": "Governing Board",
@@ -58,26 +58,6 @@
     "category": "Governing Board",
     "avatar": "./leadership-photos/mingshen-sun.jpg",
     "bio": "Mingshen is a research scientist at TikTok, leading applications and innovations of the trusted/confidential computing technologies. Previously, Mingshen worked on multiple open-source projects in security with trusted execution environments. In particular, he was fortunate to lead Apache Teaclave. Mingshen also published several academic papers on topics at the intersection of privacy and security, operating systems, and programming languages. Mingshen has two fluffy cats that keep playing hide and seek around the home all day."
-  },
-  {
-    "id": "yier-jin",
-    "name": "Yier Jin",
-    "role": "Premier Member Representative",
-    "organization": "Huawei",
-    "title": "Chief Scientist on Trusted Computing",
-    "category": "Governing Board",
-    "avatar": "./leadership-photos/yier-jin.png",
-    "bio": "Yier Jin is the Distinguished Scientist on Trusted Computing in Huawei. He is also a adjunct Professor in University of Science and Technology of China (USTC). He was an Associate Professor and IoT Term Professor in the Department of Electrical and Computer Engineering (ECE) in the University of Florida (UF). Dr. Jin received his PhD degree in Electrical Engineering in 2012 from Yale University after he got the B.S. and M.S. degrees in Electrical Engineering from Zhejiang University, China, in 2005 and 2007, respectively.\n\nHis research focuses on the areas of trusted computing, hardware security, trusted hardware intellectual property (IP) cores and hardware-software co-design for modern computing systems. Dr. Jin is a recipient of the DoE Early CAREER Award in 2016 and ONR Young Investigator Award in 2019. He received Best Paper Award at DAC'15, ASP-DAC'16, HOST'17, ACM TODAES'18, GLSVLSI'18, DATE'19, AsianHOST'20, Oakland'22, and CCS'23. He was an IEEE Council on Electronic Design Automation (CEDA) Distinguished Lecturer."
-  },
-  {
-    "id": "samuel-ortiz",
-    "name": "Samuel Ortiz",
-    "role": "General Member Representative",
-    "organization": "Rivos",
-    "title": "Principal Member of Technical Staff",
-    "category": "Governing Board",
-    "avatar": "./leadership-photos/samuel-ortiz.png",
-    "bio": "Samuel is a Principal Member of Technical Staff at Rivos, where he works on defining and implementing Confidential Computing and trusted IO on RISC-V platforms. He's been working in the software industry for more than 15 years, and has experience with operating systems, virtualization, container technologies and cloud computing. Prior to joining Rivos, he worked for Nokia, Intel and Apple. Samuel is a long time open source contributor and maintainer. He co-created and still maintains multiple open source projects like e.g. Kata Containers, Cloud Hypervisor or Confidential Containers."
   },
   {
     "id": "shankaran-gnanashanmugam",
@@ -102,7 +82,7 @@
   {
     "id": "jens-albers",
     "name": "Jens Albers",
-    "role": "General Member Representative",
+    "role": "General Member Representative | Governing Board Vice Chair",
     "organization": "Fr0ntierX",
     "title": "CTO",
     "category": "Governing Board",
@@ -112,8 +92,8 @@
   {
     "id": "dan-middleton",
     "name": "Dan Middleton",
-    "role": "Technical Advisory Council Chair",
-    "organization": "Nvidia",
+    "role": "Technical Advisory Council Member",
+    "organization": "NVIDIA",
     "title": "Principal Software Architect",
     "category": "Technical Advisory Council",
     "avatar": "./leadership-photos/dan-middleton.jpg",
@@ -150,26 +130,6 @@
     "bio": "Zhipeng Huang currently serves as Director of Open Source Ecosystem for Huawei Compute productline. Zhipeng is now the TAC member of LFAI, TAC and Outreach member of the Confidential Computing Consortium, co-lead of the Kubernetes Policy WG, project lead of CNCF Security SIG, founder of the OpenStack Cyborg project. Zhipeng is also leading a team in Huawei that works on ONNX, Kubeflow, Akraino, and other open source communities."
   },
   {
-    "id": "laura-martinez",
-    "name": "Laura Martinez",
-    "role": "Outreach Committee Chair",
-    "organization": "NVIDIA",
-    "title": "Marketing leader at NVIDIA",
-    "category": "Committee Chairs",
-    "avatar": "./leadership-photos/laura-martinez.jpg",
-    "bio": "Laura Martinez drives marketing strategy at NVIDIA for both accelerated computing and security products. As an advocate for Confidential Computing over the last few years, she's keen to uncover new opportunities for customers to revolutionize their business with GPU performant security. Laura previously served as the director of data center security marketing at Intel where she worked on the industry's first Confidential Computing solution in addition to playing a pivotal role in launching an attestation service. Prior to joining Intel in 2017, Laura worked at UC Davis Health to advance health outcomes through AI. When she was at Trend Micro, she was the founding member of the beta department, growing the customer base from zero to more than 100K in the first year. While continuing to manage that department, she channeled her love for children and technology to create Trend Micro's first parental control solution to protect kids while online."
-  },
-  {
-    "id": "rachel-wan",
-    "name": "Rachel Wan",
-    "role": "Outreach Committee Vice Chair",
-    "organization": "IBM",
-    "title": "Lead Product Manager",
-    "category": "Committee Chairs",
-    "avatar": "./leadership-photos/rachel-wan.jpg",
-    "bio": "Rachel is a Lead Product Manager at IBM, specializing in data privacy and security, with a focus on confidential computing and AI technologies. She leads product development in Confidential Computing/Confidential AI strategy and Virtual Desktop Infrastructure, helping companies ensure data compliance and security throughout the entire data lifecycle. Additionally, Rachel sits as chair of Outreach Committee at the Confidential Computing Consortium (CCC), where she previously led the CC brand repositioning efforts, evolving the messaging from awareness \"What is Confidential Computing\" to adoption \"Why it matters\"."
-  },
-  {
     "id": "mike-bursell",
     "name": "Mike Bursell",
     "role": "Executive Director",
@@ -184,19 +144,99 @@
     "name": "Simon Gallagher",
     "role": "Budget Committee Treasurer",
     "organization": "Microsoft",
-    "title": "",
+    "title": "Senior Product Manager, Azure Confidential Computing",
     "category": "Budget Committee",
+    "avatar": "./leadership-photos/simon-gallagher.jpg",
+    "bio": ""
+  },
+  {
+    "id": "brittany-kaiser",
+    "name": "Brittany Kaiser",
+    "role": "Premier Member Representative",
+    "organization": "Alpha Compute",
+    "title": "Chief Executive Officer",
+    "category": "Governing Board",
+    "avatar": "./leadership-photos/brittany-kaiser.jpg",
+    "bio": ""
+  },
+  {
+    "id": "robert-blessing-hartley",
+    "name": "Robert Blessing-Hartley",
+    "role": "Premier Member Representative",
+    "organization": "Shielded Technologies",
+    "title": "",
+    "category": "Governing Board",
+    "avatar": "./leadership-photos/robert-blessing-hartley.jpg",
+    "bio": ""
+  },
+  {
+    "id": "hu-kekai",
+    "name": "Dr. HU Kekai",
+    "role": "Premier Member Representative",
+    "organization": "Huawei",
+    "title": "",
+    "category": "Governing Board",
     "avatar": "",
     "bio": ""
   },
   {
-    "id": "caihua-li",
-    "name": "Caihua Li",
-    "role": "Governing Board Member",
+    "id": "peixuan-he",
+    "name": "Peixuan He",
+    "role": "Premier Member Representative",
     "organization": "Volcano Engine",
-    "title": "Security Research Scientist",
+    "title": "",
     "category": "Governing Board",
-    "avatar": "./leadership-photos/caihua-li.jpg",
-    "bio": "Caihua Li is a Security Research Scientist in the Security Research Group at ByteDance, where his work focuses on confidential computing, LLM infrastructure, and privacy preservation. He currently contributes to the Volcano Engine Jeddak AICC platform, designing hardware-backed solutions that establish verified trust between closed-source LLM providers and end users. Caihua received his Ph.D. in Computer Science from Yale University and his B.S. in Computer Science from Peking University. His research in privacy-preserving systems and cloud-based deep learning inference has been published at premier venues, earning a Distinguished Paper Award at NDSS 2025."
+    "avatar": "",
+    "bio": ""
+  },
+  {
+    "id": "jorge-antonio",
+    "name": "Jorge António",
+    "role": "General Member Representative",
+    "organization": "Corvex",
+    "title": "",
+    "category": "Governing Board",
+    "avatar": "./leadership-photos/jorge-antonio.jpg",
+    "bio": ""
+  },
+  {
+    "id": "simon-gallagher-tac",
+    "name": "Simon Gallagher",
+    "role": "Technical Advisory Council Chair",
+    "organization": "Microsoft",
+    "title": "Senior Product Manager, Azure Confidential Computing",
+    "category": "Technical Advisory Council",
+    "avatar": "./leadership-photos/simon-gallagher.jpg",
+    "bio": ""
+  },
+  {
+    "id": "brittany-kaiser-outreach",
+    "name": "Brittany Kaiser",
+    "role": "Outreach Committee Chair",
+    "organization": "Alpha Compute",
+    "title": "Chief Executive Officer",
+    "category": "Committee Chairs",
+    "avatar": "./leadership-photos/brittany-kaiser.jpg",
+    "bio": ""
+  },
+  {
+    "id": "milica-spuzic",
+    "name": "Milica Spuzic",
+    "role": "Outreach Committee Vice Chair",
+    "organization": "Microsoft",
+    "title": "Senior Technical Product Manager",
+    "category": "Committee Chairs",
+    "avatar": "./leadership-photos/milica-spuzic.jpg",
+    "bio": ""
+  },
+  {
+    "id": "solomon-cates",
+    "name": "Solomon Cates",
+    "role": "Regulations & Standards SIG Chair",
+    "organization": "Google",
+    "title": "Sr. Product Manager of Enterprise, Regulated, Policy, and Sovereignty",
+    "category": "Regulations & Standards SIG",
+    "avatar": "./leadership-photos/solomon-cates.jpg",
+    "bio": ""
   }
 ]

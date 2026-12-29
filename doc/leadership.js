@@ -5,8 +5,10 @@
   // helpers
   const isBlank = v => !v || String(v).toLowerCase() === "nan" || String(v).trim() === "";
   const safeLink = v => (isBlank(v) ? "" : (/^https?:\/\//i.test(v) ? v : "https://" + v));
+  const PLACEHOLDER_AVATAR = "./leadership-photos/placeholder.svg";
   const fixAvatarUrl = url => {
-    if (!url) return "";
+    // Use a generic placeholder when there is no photo
+    if (!url) url = PLACEHOLDER_AVATAR;
     // Handle relative paths
     if (url.startsWith('./')) {
       return url.replace('./leadership-photos/', '../ccc-leadership/leadership-photos/');
@@ -132,6 +134,7 @@
     const categoryOrder = [
       { key: 'Governing Board', label: 'Governing Board' },
       { key: 'Committee Chairs', label: 'Outreach' },
+      { key: 'Regulations & Standards SIG', label: 'Regulations & Standards SIG' },
       { key: 'Technical Advisory Council', label: 'Technical Advisory Council' },
       { key: 'Staff', label: 'Staff' },
       { key: 'Budget Committee', label: 'Budget Committee' }
